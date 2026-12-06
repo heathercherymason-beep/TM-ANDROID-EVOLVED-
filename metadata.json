@@ -1,0 +1,6 @@
+{
+  "name": "The Medium Evolved",
+  "description": "Unofficial experimental Android compatibility inspector, launcher, and touchscreen control host for The Medium (2021) PC files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

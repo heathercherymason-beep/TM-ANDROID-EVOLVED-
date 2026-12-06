@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">The Medium Evolved</string>
+
+    <!-- Navigation Destinations -->
+    <string name="nav_launcher">Launcher</string>
+    <string name="nav_scanner">Inspector</string>
+    <string name="nav_compatibility">Runtime</string>
+    <string name="nav_settings">Config</string>
+    <string name="nav_diagnostics">Saves &amp; Logs</string>
+
+    <!-- Launcher -->
+    <string name="launcher_subtitle">Experimental ARM64 / Vulkan Compatibility Port</string>
+    <string name="launcher_play">Launch Runtime</string>
+    <string name="launcher_open_controls">Controls Calibration</string>
+    <string name="launcher_scan_cta">Inspect Game Directory</string>
+    <string name="launcher_target_dir_label">Expected PC Install Path: /storage/emulated/0/TM/</string>
+    <string name="launcher_no_runtime_title">Phase 1 Compatibility &amp; Runtime Gate</string>
+    <string name="launcher_no_runtime_body">PC x86-64 binaries cannot execute natively on ARM64 Android without a translation layer (Box64/FEX + Wine/DXVK-VKD3D) or an ARM64 UE4 rebuild. Scan your TM directory first to verify PE headers, UE4 version, Pak compression, and shader dependencies.</string>
+
+    <!-- Scanner -->
+    <string name="scanner_pick_folder">Select /TM/ Folder</string>
+    <string name="scanner_pick_file">Inspect Single File</string>
+    <string name="scanner_rescan">Re-Scan Linked Folder</string>
+    <string name="scanner_empty_title">No Directory Linked</string>
+    <string name="scanner_empty_body">Use Android Storage Access Framework to grant read-only access to /storage/emulated/0/TM/ without broad storage permissions.</string>
+    <string name="scanner_upload_guide_title">Files Needed for Deep Analysis</string>
+
+    <!-- Controls Overlay -->
+    <string name="controls_exit">Exit Testbed</string>
+    <string name="controls_pause">Pause</string>
+    <string name="controls_inventory">Inventory</string>
+    <string name="controls_interact">Interact</string>
+    <string name="controls_spirit">Spirit</string>
+    <string name="controls_run">Run</string>
+    <string name="controls_focus">Focus</string>
+</resources>
